@@ -20,12 +20,12 @@ Tobi Lawal,tobi lawal,DAL,F,Out,True,False,2026-12-02,Lawal (groin) has been rul
 Dereck Lively II,dereck lively,DAL,C,Out,True,False,2026-12-02,Lively (foot) has been ruled out for Monday's game against Boston.,2026-11-29
 Sergio de Larrea,sergio de larrea,DAL,F,Out,True,False,2026-12-14,De Larrea (knee) is out for Friday's game against the Suns.,2026-11-29
 Tarik Biberovic,tarik biberovic,DAL,F,Out,True,False,2026-12-04,Biberovic (heel) is out for Friday's game against the Suns.,2026-11-29
+Spencer Jones,spencer jones,DEN,F,Out,True,False,2026-11-30,"Jones (thumb) has been ruled out for the remainder of Sunday's game against the Raptors, Bennett Durando of The Denver Post reports.",2026-11-29
 Duncan Robinson,duncan robinson,DET,F,Out,True,False,2026-11-30,Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.,2026-11-29
 Jalen Duren,jalen duren,DET,C,Out,True,False,2026-11-30,Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.,2026-11-29
 Cade Cunningham,cade cunningham,DET,G,Out,True,False,2026-11-30,"Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",2026-11-29
 Ebuka Okorie,ebuka okorie,DET,G,Out,True,False,2026-12-13,"The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com.",2026-11-29
 Taurean Prince,taurean prince,DET,F,Out,True,False,2026-12-26,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",2026-11-29
-Gui Santos,gui santos,GSW,F,Day-To-Day,False,True,2026-11-29,Santos (knee) is questionable for Sunday's game against the Clippers.,2026-11-29
 Stephen Curry,stephen curry,GSW,G,Out,True,False,2026-12-12,"Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports",2026-11-29
 Kristaps Porzingis,kristaps porzingis,GSW,C,Out,True,False,2027-01-02,Porzingis announced on his social media that he's stepping away from basketball.,2026-11-29
 Moses Moody,moses moody,GSW,G,Out,True,False,2026-12-01,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-11-29
@@ -47,7 +47,6 @@ Richie Saunders,richie saunders,MEM,G,Out,True,False,2026-12-01,"Saunders signed
 Myles Turner,myles turner,MIL,C,Out,True,False,2026-12-02,Turner (knee) won't play in Monday's game against the Spurs.,2026-11-29
 Jaylen Clark,jaylen clark,MIN,G,Out,True,False,2026-12-10,Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.,2026-11-29
 Rocco Zikarsky,rocco zikarsky,MIN,C,Day-To-Day,False,True,2026-12-04,Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.,2026-11-29
-Rudy Gobert,rudy gobert,MIN,C,Day-To-Day,False,True,2026-11-29,Gobert (foot) is questionable for Sunday's game against the Kings.,2026-11-29
 LaMelo Ball,lamelo ball,MIN,G,Out,True,False,2026-12-01,Ball (ankle) is out for Sunday's game against the Kings.,2026-11-29
 Donte DiVincenzo,donte divincenzo,MIN,G,Out,True,False,2027-01-03,"DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic repor",2026-11-29
 Anthony Edwards,anthony edwards,MIN,G,Out,True,False,2026-12-21,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",2026-11-29
@@ -76,6 +75,7 @@ Jaylen Brown,jaylen brown,PHI,G,Day-To-Day,False,True,2026-12-01,"Brown (hamstri
 Dominick Barlow,dominick barlow,PHI,F,Day-To-Day,False,True,2026-12-01,Barlow is out for Saturday's game against the Rockets due to lower-back injury management.,2026-11-29
 Ariel Hukporti,ariel hukporti,PHI,C,Out,True,False,2027-10-01,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-11-29
 Mark Williams,mark williams,PHX,C,Out,True,False,2027-02-03,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-11-29
+Deni Avdija,deni avdija,POR,F,Day-To-Day,False,True,2026-12-01,Avdija will not return to Sunday's game against the Pelicans due to a right quad contusion.,2026-11-29
 Robert Williams III,robert williams,POR,C,Out,True,False,2026-12-01,Williams (illness) is out for Sunday's game against the Pelicans.,2026-11-29
 Chris Youngblood,chris youngblood,POR,G,Out,True,False,2026-12-05,Youngblood (heel) has been ruled out for Sunday's game against New Orleans.,2026-11-29
 Yang Hansen,yang hansen,POR,C,Out,True,False,2026-12-01,Yang (ankle) has been ruled out for Sunday's game against the Pelicans.,2026-11-29
