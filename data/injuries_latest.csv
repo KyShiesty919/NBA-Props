@@ -1,4 +1,5 @@
 player,player_key,team,pos,status,is_out,is_dtd,return_date,note,as_of
+Nickeil Alexander-Walker,nickeil alexander walker,ATL,G,Day-To-Day,False,True,2026-12-01,Alexander-Walker is questionable for Tuesday's game against Miami due to an illness.,2026-12-01
 Jock Landale,jock landale,ATL,C,Out,True,False,2026-12-04,Landale (toe) is out for Tuesday's game against Miami.,2026-12-01
 Asa Newell,asa newell,ATL,F,Out,True,False,2027-03-17,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L",2026-12-01
 CJ McCollum,cj mccollum,ATL,G,Out,True,False,2026-12-19,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",2026-12-01
@@ -12,6 +13,7 @@ Kon Knueppel,kon knueppel,CHA,G,Out,True,False,2026-12-12,Knueppel (hamstring) w
 Leonard Miller,leonard miller,CHI,F,Day-To-Day,False,True,2026-12-01,Miller (hamstring) is listed as questionable for Tuesday's game against New York.,2026-12-01
 Norman Powell,norman powell,CHI,G,Out,True,False,2026-12-03,Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.,2026-12-01
 Caleb Wilson,caleb wilson,CHI,F,Out,True,False,2026-12-13,"Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",2026-12-01
+Norchad Omier,norchad omier,CLE,C,Out,True,False,2027-01-13,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",2026-12-01
 Nae'Qwan Tomlin,naeqwan tomlin,CLE,F,Out,True,False,2026-12-15,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",2026-12-01
 Evan Mobley,evan mobley,CLE,C,Out,True,False,2026-12-10,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,2026-12-01
 Caleb Martin,caleb martin,DAL,F,Day-To-Day,False,True,2026-12-02,Martin (ankle) won't play Monday against the Celtics.,2026-12-01
@@ -37,13 +39,13 @@ Stephen Curry,stephen curry,GSW,G,Out,True,False,2026-12-07,"Curry is expected t
 Kristaps Porzingis,kristaps porzingis,GSW,C,Out,True,False,2027-01-02,Porzingis announced on his social media that he's stepping away from basketball.,2026-12-01
 Moses Moody,moses moody,GSW,G,Out,True,False,2026-12-07,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-12-01
 Jimmy Butler III,jimmy butler,GSW,F,Out,True,False,2027-01-02,"Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",2026-12-01
-Fred VanVleet,fred vanvleet,HOU,G,Day-To-Day,False,True,2026-12-01,"VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 min",2026-12-01
-Isaiah Crawford,isaiah crawford,HOU,F,Day-To-Day,False,True,2026-12-01,Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.,2026-12-01
+Isaiah Crawford,isaiah crawford,HOU,F,Out,True,False,2026-12-06,Crawford (knee) has been ruled out for Tuesday's game against Toronto.,2026-12-01
+Fred VanVleet,fred vanvleet,HOU,G,Out,True,False,2026-12-06,VanVleet (rest) is out for Tuesday's game against Toronto.,2026-12-01
 T.J. McConnell,tj mcconnell,IND,G,Day-To-Day,False,True,2026-12-01,McConnell (hamstring) is questionable for Tuesday's game against Cleveland.,2026-12-01
 Tyrese Haliburton,tyrese haliburton,IND,G,Out,True,False,2026-12-01,Haliburton (hamstring) is probable for Tuesday's game against the Cavaliers.,2026-12-01
 Johnny Furphy,johnny furphy,IND,G,Out,True,False,2026-12-13,"The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",2026-12-01
 Ben Sheppard,ben sheppard,IND,G,Out,True,False,2027-01-02,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-12-01
-Yanic Konan Niederhauser,yanic konan niederhauser,LAC,C,Day-To-Day,False,True,2026-12-01,"NBA writer Justin RussoNiederhauser (toe) is questionable for Tuesday's game against the Suns, Justin Russo reports.",2026-12-01
+Yanic Konan Niederhauser,yanic konan niederhauser,LAC,C,Out,True,False,2026-12-02,"Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",2026-12-01
 Bradley Beal,bradley beal,LAC,G,Out,True,False,2026-12-06,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-12-01
 Jordan Miller,jordan miller,LAC,G,Out,True,False,2027-03-02,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-12-01
 Zach Edey,zach edey,MEM,C,Out,True,False,2026-12-02,Edey (ankle) has been ruled out for Tuesday's game against the 76ers.,2026-12-01
@@ -53,8 +55,8 @@ Cameron Boozer,cameron boozer,MEM,F,Out,True,False,2026-12-21,"Boozer (ankle) wi
 Jerami Grant,jerami grant,MEM,F,Out,True,False,2026-12-12,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,2026-12-01
 GG Jackson,gg jackson,MEM,F,Out,True,False,2027-01-18,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approx,2026-12-01
 Richie Saunders,richie saunders,MEM,G,Out,True,False,2027-01-18,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",2026-12-01
+Giannis Antetokounmpo,giannis antetokounmpo,MIA,F,Day-To-Day,False,True,2026-12-01,Antetokounmpo (leg) is listed as probable for Tuesday's game against the Hawks.,2026-12-01
 Pelle Larsson,pelle larsson,MIA,G,Day-To-Day,False,True,2026-12-01,Larsson (hip) is listed as questionable for Tuesday's game against the Hawks.,2026-12-01
-Giannis Antetokounmpo,giannis antetokounmpo,MIA,F,Day-To-Day,False,True,2026-12-01,Antetokounmpo (lower leg) is listed as questionable for Tuesday's game against Atlanta.,2026-12-01
 Jaime Jaquez Jr.,jaime jaquez,MIL,F,Day-To-Day,False,True,2026-12-02,Jaquez (ankle) won't play Monday against San Antonio.,2026-12-01
 Kasparas Jakucionis,kasparas jakucionis,MIL,G,Out,True,False,2026-12-02,Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.,2026-12-01
 Myles Turner,myles turner,MIL,C,Out,True,False,2027-01-12,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-12-01
@@ -67,9 +69,9 @@ Trey Murphy III,trey murphy,NOP,F,Day-To-Day,False,True,2026-12-02,Murphy (knees
 Herbert Jones,herbert jones,NOP,F,Day-To-Day,False,True,2026-12-02,Jones (knee) has been ruled out for Monday's game against the Kings.,2026-12-01
 Julian Reese,julian reese,NOP,F,Day-To-Day,False,True,2026-12-01,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",2026-12-01
 Dejounte Murray,dejounte murray,NOP,G,Out,True,False,2026-12-07,Murray (ankle) is out for Friday's game against Memphis.,2026-12-01
-Jordan Clarkson,jordan clarkson,NYK,G,Day-To-Day,False,True,2026-12-01,Clarkson (foot) is questionable for Tuesday's game in Chicago.,2026-12-01
+Josh Hart,josh hart,NYK,G,Out,True,False,2026-12-02,Hart (calf) is out for Tuesday's game against the Bulls.,2026-12-01
+Jordan Clarkson,jordan clarkson,NYK,G,Out,True,False,2026-12-02,Clarkson (foot) has been ruled out for Tuesday's game against Chicago.,2026-12-01
 Andre Drummond,andre drummond,NYK,C,Out,True,False,2026-12-02,Drummond (concussion) has been ruled out for Tuesday's game against Chicago.,2026-12-01
-Josh Hart,josh hart,NYK,G,Day-To-Day,False,True,2026-12-01,Hart (calf) is questionable for Tuesday's game against the Bulls.,2026-12-01
 Jaylin Williams,jaylin williams,OKC,F,Out,True,False,2026-12-02,Williams (back) has been ruled out for Monday's game against the Nets.,2026-12-01
 Aday Mara,aday mara,OKC,C,Out,True,False,2026-12-02,Mara (shin) has been ruled out for Monday's game against the Nets.,2026-12-01
 Nikola Topic,nikola topic,OKC,G,Out,True,False,2026-12-13,"Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports.",2026-12-01
@@ -77,7 +79,6 @@ Jalen Williams,jalen williams,OKC,G,Out,True,False,2027-03-02,"Williams (ankle) 
 Thomas Sorber,thomas sorber,OKC,C,Out,True,False,2027-01-31,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on",2026-12-01
 Cason Wallace,cason wallace,OKC,G,Out,True,False,2027-03-02,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of",2026-12-01
 Chet Holmgren,chet holmgren,OKC,C,Out,True,False,2027-01-02,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",2026-12-01
-Kevin Porter Jr.,kevin porter,ORL,G,Day-To-Day,False,True,2026-12-02,Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.,2026-12-01
 Paolo Banchero,paolo banchero,ORL,F,Out,True,False,2026-12-06,"Banchero (ankle) has been participating in on-court work and remains ""right on schedule,"" Jason Beede of the Orlando Sentinel reports.",2026-12-01
 Izaiyah Nelson,izaiyah nelson,ORL,F,Out,True,False,2026-12-06,Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.,2026-12-01
 Jonathan Isaac,jonathan isaac,ORL,F,Out,True,False,2026-12-06,Isaac (knee) has been ruled out for Sunday's game against the Pistons.,2026-12-01
@@ -87,8 +88,8 @@ Dominick Barlow,dominick barlow,PHI,F,Day-To-Day,False,True,2026-12-01,Barlow (b
 Jaylen Brown,jaylen brown,PHI,G,Out,True,False,2026-12-02,Brown (hamstring) won't play Tuesday against Memphis.,2026-12-01
 Ariel Hukporti,ariel hukporti,PHI,C,Out,True,False,2027-10-01,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-12-01
 Mark Williams,mark williams,PHX,C,Out,True,False,2027-02-03,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-12-01
+Robert Williams III,robert williams,POR,C,Out,True,False,2026-12-03,Williams (illness) is out for Tuesday's game against the Timberwolves.,2026-12-01
 Chris Youngblood,chris youngblood,POR,G,Out,True,False,2026-12-01,Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.,2026-12-01
-Robert Williams III,robert williams,POR,C,Day-To-Day,False,True,2026-12-01,Williams (illness) is questionable for Tuesday's game against the Timberwolves.,2026-12-01
 Yang Hansen,yang hansen,POR,C,Out,True,False,2026-12-03,Hansen (ankle) is out for Tuesday's game versus the Timberwolves.,2026-12-01
 Damian Lillard,damian lillard,POR,G,Out,True,False,2026-12-03,Lillard (calf) won't play in Tuesday's game against the Timberwolves.,2026-12-01
 Deni Avdija,deni avdija,POR,F,Day-To-Day,False,True,2026-12-01,Avdija (quad) is questionable for Tuesday's game against the Timberwolves.,2026-12-01
