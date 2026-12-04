@@ -27,17 +27,15 @@ Stephen Curry,stephen curry,GSW,G,Out,True,False,2026-12-07,"Curry is expected t
 Kristaps Porzingis,kristaps porzingis,GSW,C,Out,True,False,2027-01-02,Porzingis announced on his social media that he's stepping away from basketball.,2026-12-04
 Moses Moody,moses moody,GSW,G,Out,True,False,2026-12-30,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-12-04
 Jimmy Butler III,jimmy butler,GSW,F,Out,True,False,2027-01-02,"Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",2026-12-04
-Fred VanVleet,fred vanvleet,HOU,G,Day-To-Day,False,True,2026-12-06,VanVleet (rest) is out for Tuesday's game against Toronto.,2026-12-04
-Isaiah Crawford,isaiah crawford,HOU,F,Day-To-Day,False,True,2026-12-06,Crawford (knee) has been ruled out for Tuesday's game against Toronto.,2026-12-04
-Quenton Jackson,quenton jackson,IND,G,Day-To-Day,False,True,2026-12-07,"Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",2026-12-04
+Quenton Jackson,quenton jackson,IND,G,Out,True,False,2027-02-26,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-04
 T.J. McConnell,tj mcconnell,IND,G,Day-To-Day,False,True,2026-12-07,"McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",2026-12-04
 Tyrese Haliburton,tyrese haliburton,IND,G,Out,True,False,2026-12-07,Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.,2026-12-04
 Johnny Furphy,johnny furphy,IND,G,Out,True,False,2026-12-13,Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.,2026-12-04
 Ben Sheppard,ben sheppard,IND,G,Out,True,False,2027-01-02,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-12-04
+Yanic Konan Niederhauser,yanic konan niederhauser,LAC,C,Out,True,False,2026-12-10,"Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",2026-12-04
 Darius Garland,darius garland,LAC,G,Day-To-Day,False,True,2026-12-06,"Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20",2026-12-04
 Brandon Ingram,brandon ingram,LAC,F,Day-To-Day,False,True,2026-12-06,"Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",2026-12-04
 Rui Hachimura,rui hachimura,LAC,F,Day-To-Day,False,True,2026-12-06,"Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",2026-12-04
-Yanic Konan Niederhauser,yanic konan niederhauser,LAC,C,Out,True,False,2026-12-06,"Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",2026-12-04
 Bradley Beal,bradley beal,LAC,G,Out,True,False,2026-12-06,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-12-04
 Jordan Miller,jordan miller,LAC,G,Out,True,False,2027-03-02,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-12-04
 Matisse Thybulle,matisse thybulle,LAL,G,Day-To-Day,False,True,2026-12-06,"Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one r",2026-12-04
@@ -86,11 +84,11 @@ Zach LaVine,zach lavine,SAC,G,Out,True,False,2026-12-16,"LaVine (knee) remains s
 Ben Simmons,ben simmons,SAC,G,Out,True,False,2027-10-01,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-12-04
 Tobias Harris,tobias harris,SAS,F,Out,True,False,2026-12-13,Harris was assigned to the G League's Austin Spurs and recalled Thursday.,2026-12-04
 Jayden Quaintance,jayden quaintance,SAS,F,Out,True,False,2026-12-13,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,2026-12-04
+Kawhi Leonard,kawhi leonard,TOR,F,Out,True,False,2026-12-13,"Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",2026-12-04
 Collin Murray-Boyles,collin murray boyles,TOR,F,Day-To-Day,False,True,2026-12-07,"Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-04
 Trayce Jackson-Davis,trayce jackson davis,TOR,F,Day-To-Day,False,True,2026-12-07,"Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-04
 Scottie Barnes,scottie barnes,TOR,F,Day-To-Day,False,True,2026-12-07,"Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-04
 Immanuel Quickley,immanuel quickley,TOR,G,Day-To-Day,False,True,2026-12-07,"Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",2026-12-04
-Kawhi Leonard,kawhi leonard,TOR,F,Out,True,False,2026-12-07,"Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",2026-12-04
 RJ Barrett,rj barrett,TOR,F,Out,True,False,2026-12-13,"Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",2026-12-04
 Josh Green,josh green,UTA,G,Day-To-Day,False,True,2026-12-06,Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.,2026-12-04
 Svi Mykhailiuk,svi mykhailiuk,UTA,G,Out,True,False,2026-12-06,Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.,2026-12-04
