@@ -25,7 +25,7 @@ Ebuka Okorie,ebuka okorie,DET,G,Out,True,False,2026-12-13,"The Pistons announced
 Taurean Prince,taurean prince,DET,F,Out,True,False,2026-12-26,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",2026-12-04
 Stephen Curry,stephen curry,GSW,G,Out,True,False,2026-12-07,"Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of T",2026-12-04
 Kristaps Porzingis,kristaps porzingis,GSW,C,Out,True,False,2027-01-02,Porzingis announced on his social media that he's stepping away from basketball.,2026-12-04
-Moses Moody,moses moody,GSW,G,Out,True,False,2026-12-07,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-12-04
+Moses Moody,moses moody,GSW,G,Out,True,False,2026-12-30,"Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN rep",2026-12-04
 Jimmy Butler III,jimmy butler,GSW,F,Out,True,False,2027-01-02,"Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",2026-12-04
 Fred VanVleet,fred vanvleet,HOU,G,Day-To-Day,False,True,2026-12-06,VanVleet (rest) is out for Tuesday's game against Toronto.,2026-12-04
 Isaiah Crawford,isaiah crawford,HOU,F,Day-To-Day,False,True,2026-12-06,Crawford (knee) has been ruled out for Tuesday's game against Toronto.,2026-12-04
@@ -59,16 +59,16 @@ Herbert Jones,herbert jones,NOP,F,Day-To-Day,False,True,2026-12-07,Jones (knee) 
 Bennedict Mathurin,bennedict mathurin,NOP,G,Day-To-Day,False,True,2026-12-07,Mathurin (foot) is out for Wednesday's game against the Lakers.,2026-12-04
 Jalen Green,jalen green,NOP,G,Day-To-Day,False,True,2026-12-07,"Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ",2026-12-04
 Julian Reese,julian reese,NOP,F,Day-To-Day,False,True,2026-12-04,"The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",2026-12-04
+Andre Drummond,andre drummond,NYK,C,Out,True,False,2026-12-06,Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.,2026-12-04
 Karl-Anthony Towns,karl anthony towns,NYK,C,Day-To-Day,False,True,2026-12-06,"Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",2026-12-04
 Jordan Clarkson,jordan clarkson,NYK,G,Day-To-Day,False,True,2026-12-06,Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.,2026-12-04
-Andre Drummond,andre drummond,NYK,C,Out,True,False,2026-12-06,Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.,2026-12-04
 Ajay Mitchell,ajay mitchell,OKC,G,Day-To-Day,False,True,2026-12-06,"Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assi",2026-12-04
 Jaylin Williams,jaylin williams,OKC,F,Out,True,False,2026-12-10,Williams (back) is listed as out for Wednesday's game against Brooklyn.,2026-12-04
 Jalen Williams,jalen williams,OKC,G,Out,True,False,2027-03-02,"Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",2026-12-04
 Thomas Sorber,thomas sorber,OKC,C,Out,True,False,2027-01-31,"Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on",2026-12-04
 Cason Wallace,cason wallace,OKC,G,Out,True,False,2027-03-02,"Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of",2026-12-04
 Chet Holmgren,chet holmgren,OKC,C,Out,True,False,2027-01-02,"Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports.",2026-12-04
-Paolo Banchero,paolo banchero,ORL,F,Out,True,False,2026-12-06,"Banchero (ankle) has been participating in on-court work and remains ""right on schedule,"" Jason Beede of the Orlando Sentinel reports.",2026-12-04
+Paolo Banchero,paolo banchero,ORL,F,Out,True,False,2026-12-14,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a tim",2026-12-04
 Izaiyah Nelson,izaiyah nelson,ORL,F,Out,True,False,2026-12-06,Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.,2026-12-04
 Jonathan Isaac,jonathan isaac,ORL,F,Out,True,False,2026-12-06,Isaac (knee) has been ruled out for Sunday's game against the Pistons.,2026-12-04
 Noah Penda,noah penda,ORL,F,Out,True,False,2026-12-06,Penda (hamstring) has been ruled out for Sunday's game against the Pistons.,2026-12-04
@@ -84,8 +84,8 @@ Vit Krejci,vit krejci,POR,G,Out,True,False,2027-01-12,"Krejci underwent surgery 
 Shaedon Sharpe,shaedon sharpe,POR,G,Out,True,False,2027-03-02,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",2026-12-04
 Zach LaVine,zach lavine,SAC,G,Out,True,False,2026-12-16,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",2026-12-04
 Ben Simmons,ben simmons,SAC,G,Out,True,False,2027-10-01,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-12-04
+Tobias Harris,tobias harris,SAS,F,Out,True,False,2026-12-13,Harris was assigned to the G League's Austin Spurs and recalled Thursday.,2026-12-04
 Jayden Quaintance,jayden quaintance,SAS,F,Out,True,False,2026-12-13,Quaintance (knee) has been ruled out for Friday's game against the Mavericks.,2026-12-04
-Tobias Harris,tobias harris,SAS,F,Out,True,False,2026-12-13,Harris (calf) is out for Friday's game against the Mavericks.,2026-12-04
 Collin Murray-Boyles,collin murray boyles,TOR,F,Day-To-Day,False,True,2026-12-07,"Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-04
 Trayce Jackson-Davis,trayce jackson davis,TOR,F,Day-To-Day,False,True,2026-12-07,"Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-04
 Scottie Barnes,scottie barnes,TOR,F,Day-To-Day,False,True,2026-12-07,"Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",2026-12-04
