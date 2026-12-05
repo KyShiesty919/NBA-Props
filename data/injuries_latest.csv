@@ -1,4 +1,5 @@
 player,player_key,team,pos,status,is_out,is_dtd,return_date,note,as_of
+Luguentz Dort,luguentz dort,ATL,G,Out,True,False,2026-12-12,Dort (shoulder) won't return to Friday's game against the 76ers.,2026-12-04
 Asa Newell,asa newell,ATL,F,Out,True,False,2027-03-17,"Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the L",2026-12-04
 CJ McCollum,cj mccollum,ATL,G,Out,True,False,2026-12-19,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",2026-12-04
 Mouhamed Gueye,mouhamed gueye,ATL,F,Out,True,False,2026-12-12,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",2026-12-04
@@ -12,9 +13,8 @@ Caleb Wilson,caleb wilson,CHI,F,Out,True,False,2026-12-13,"Wilson (hand) is expe
 Norchad Omier,norchad omier,CLE,C,Out,True,False,2027-01-13,"Omier has agreed to a two-way contract with the Timberwolves, Michael Scotto of HoopsHype.com reports.",2026-12-04
 Nae'Qwan Tomlin,naeqwan tomlin,CLE,F,Out,True,False,2026-12-15,"Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",2026-12-04
 Evan Mobley,evan mobley,CLE,C,Out,True,False,2026-12-10,Mobley (toe) has been cleared for full basketball activities and is expected to progress toward a return to play over the next 1-2 weeks.,2026-12-04
-Marcus Sasser,marcus sasser,DAL,G,Day-To-Day,False,True,2026-12-04,Sasser (leg) is listed as doubtful for Friday's game against the Spurs.,2026-12-04
-Caleb Martin,caleb martin,DAL,F,Day-To-Day,False,True,2026-12-04,Martin (ankle) is doubtful for Friday's game against the Spurs.,2026-12-04
-Tobi Lawal,tobi lawal,DAL,F,Out,True,False,2026-12-04,Lawal (groin) is questionable for Friday's game against San Antonio.,2026-12-04
+Marcus Sasser,marcus sasser,DAL,G,Out,True,False,2026-12-14,Sasser (leg) won't play Friday against the Spurs.,2026-12-04
+Caleb Martin,caleb martin,DAL,F,Out,True,False,2026-12-14,Martin (ankle) has been ruled out for Friday's game against the Spurs.,2026-12-04
 Tarik Biberovic,tarik biberovic,DAL,F,Out,True,False,2026-12-19,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,2026-12-04
 Dereck Lively II,dereck lively,DAL,C,Out,True,False,2026-12-14,Lively (foot) has been ruled out for Monday's game against Boston.,2026-12-04
 Sergio de Larrea,sergio de larrea,DAL,F,Out,True,False,2026-12-14,De Larrea (knee) is out for Friday's game against the Suns.,2026-12-04
@@ -75,9 +75,10 @@ Jaylen Brown,jaylen brown,PHI,G,Out,True,False,2026-12-08,Brown (hamstring) is o
 Ariel Hukporti,ariel hukporti,PHI,C,Out,True,False,2027-10-01,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-12-04
 Dejounte Murray,dejounte murray,PHX,G,Out,True,False,2026-12-06,"The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN re",2026-12-04
 Mark Williams,mark williams,PHX,C,Out,True,False,2027-02-03,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-12-04
-Robert Williams III,robert williams,POR,C,Out,True,False,2026-12-05,Williams (illness) has been ruled out for Thursday's game against the Jazz.,2026-12-04
-Yang Hansen,yang hansen,POR,C,Out,True,False,2026-12-05,Hansen (ankle) is listed as out for Thursday's game versus Utah.,2026-12-04
-Damian Lillard,damian lillard,POR,G,Out,True,False,2026-12-05,Lillard (calf) is listed as out for Thursday's game against Utah.,2026-12-04
+Yang Hansen,yang hansen,POR,C,Out,True,False,2026-12-12,Hansen (ankle) is out for Saturday's game against the Grizzlies.,2026-12-04
+Robert Williams III,robert williams,POR,C,Out,True,False,2026-12-05,Williams (illness) is listed as questionable for Saturday's game against the Grizzlies.,2026-12-04
+Jrue Holiday,jrue holiday,POR,G,Day-To-Day,False,True,2026-12-05,Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness.,2026-12-04
+Damian Lillard,damian lillard,POR,G,Out,True,False,2026-12-12,Lillard (calf) has been ruled out for Saturday's game against Memphis.,2026-12-04
 Vit Krejci,vit krejci,POR,G,Out,True,False,2027-01-12,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",2026-12-04
 Shaedon Sharpe,shaedon sharpe,POR,G,Out,True,False,2027-03-02,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",2026-12-04
 Zach LaVine,zach lavine,SAC,G,Out,True,False,2026-12-16,"LaVine (knee) remains sidelined for at least two more weeks after an MRI revealed patellofemoral pain, James Ham of ESPN 1320 Sacramento reports.",2026-12-04
