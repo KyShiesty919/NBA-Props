@@ -4,7 +4,6 @@ Asa Newell,asa newell,ATL,F,Out,True,False,2027-03-17,"Newell underwent surgery 
 CJ McCollum,cj mccollum,ATL,G,Out,True,False,2026-12-19,"McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",2026-12-07
 Mouhamed Gueye,mouhamed gueye,ATL,F,Out,True,False,2026-12-19,"Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",2026-12-07
 Henri Veesaar,henri veesaar,ATL,C,Out,True,False,2027-07-01,"Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",2026-12-07
-Egor Demin,egor demin,BKN,G,Day-To-Day,False,True,2026-12-07,Demin (back) is listed as probable for Monday's game against the Bulls.,2026-12-07
 Moritz Wagner,moritz wagner,BKN,C,Out,True,False,2026-12-10,Wagner (knee) has been ruled out for Monday's game against the Bulls.,2026-12-07
 Nolan Traore,nolan traore,BKN,G,Out,True,False,2027-01-27,"Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",2026-12-07
 Coby White,coby white,CHA,G,Day-To-Day,False,True,2026-12-07,White (back) is listed as questionable for Monday's game in Toronto.,2026-12-07
@@ -20,6 +19,7 @@ Marcus Sasser,marcus sasser,DAL,G,Day-To-Day,False,True,2026-12-10,Sasser (leg) 
 Caleb Martin,caleb martin,DAL,F,Out,True,False,2026-12-10,Martin (ankle) has been ruled out for Friday's game against the Spurs.,2026-12-07
 Tarik Biberovic,tarik biberovic,DAL,F,Out,True,False,2026-12-19,Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.,2026-12-07
 Sergio de Larrea,sergio de larrea,DAL,F,Out,True,False,2026-12-14,De Larrea (knee) is out for Friday's game against the Suns.,2026-12-07
+Jamal Murray,jamal murray,DEN,G,Day-To-Day,False,True,2026-12-10,"Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Ki",2026-12-07
 Spencer Jones,spencer jones,DEN,F,Out,True,False,2026-12-17,"Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",2026-12-07
 Javonte Green,javonte green,DET,G,Day-To-Day,False,True,2026-12-10,Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.,2026-12-07
 Paul Reed,paul reed,DET,F,Day-To-Day,False,True,2026-12-10,"Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes",2026-12-07
@@ -37,16 +37,16 @@ Ben Sheppard,ben sheppard,IND,G,Out,True,False,2027-01-02,"Head coach Rick Carli
 Yanic Konan Niederhauser,yanic konan niederhauser,LAC,C,Out,True,False,2026-12-10,"Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",2026-12-07
 Bradley Beal,bradley beal,LAC,G,Out,True,False,2026-12-31,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-12-07
 Jordan Miller,jordan miller,LAC,G,Out,True,False,2027-03-02,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-12-07
-Scotty Pippen Jr.,scotty pippen,MEM,G,Out,True,False,2026-12-08,Pippen (back) is out for Wednesday's game against the Clippers.,2026-12-07
+Scotty Pippen Jr.,scotty pippen,MEM,G,Out,True,False,2026-12-12,Pippen (back) is out for Wednesday's game against the Clippers.,2026-12-07
 Cameron Boozer,cameron boozer,MEM,F,Out,True,False,2026-12-21,"Boozer (ankle) will be re-evaluated in four weeks, Brett Siegel of ClutchPoints.com reports.",2026-12-07
-Jerami Grant,jerami grant,MEM,F,Out,True,False,2026-12-08,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,2026-12-07
+Jerami Grant,jerami grant,MEM,F,Out,True,False,2026-12-12,Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.,2026-12-07
 GG Jackson,gg jackson,MEM,F,Out,True,False,2027-01-18,Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approx,2026-12-07
 Richie Saunders,richie saunders,MEM,G,Out,True,False,2027-01-18,"Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",2026-12-07
 Pelle Larsson,pelle larsson,MIA,G,Day-To-Day,False,True,2026-12-07,Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.,2026-12-07
 Giannis Antetokounmpo,giannis antetokounmpo,MIA,F,Day-To-Day,False,True,2026-12-07,Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.,2026-12-07
 Myles Turner,myles turner,MIL,C,Out,True,False,2027-01-12,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-12-07
-Jaylen Clark,jaylen clark,MIN,G,Out,True,False,2026-12-10,Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.,2026-12-07
-Donte DiVincenzo,donte divincenzo,MIN,G,Out,True,False,2027-01-03,DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.,2026-12-07
+Donte DiVincenzo,donte divincenzo,MIN,G,Out,True,False,2027-01-03,DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,2026-12-07
+Jaylen Clark,jaylen clark,MIN,G,Out,True,False,2026-12-10,Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.,2026-12-07
 Jaden McDaniels,jaden mcdaniels,MIN,F,Day-To-Day,False,True,2026-12-10,McDaniels (illness) has been ruled out for Sunday's game against the Clippers.,2026-12-07
 LaMelo Ball,lamelo ball,MIN,G,Out,True,False,2026-12-10,Ball (ankle) has been ruled out for Sunday's game against the Clippers.,2026-12-07
 Anthony Edwards,anthony edwards,MIN,G,Out,True,False,2026-12-21,"Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",2026-12-07
@@ -65,8 +65,8 @@ Izaiyah Nelson,izaiyah nelson,ORL,F,Out,True,False,2026-12-14,Nelson (ankle) has
 Noah Penda,noah penda,ORL,F,Out,True,False,2026-12-14,Penda (hamstring) has been ruled out for Sunday's game at Cleveland.,2026-12-07
 Jonathan Isaac,jonathan isaac,ORL,F,Out,True,False,2026-12-14,Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.,2026-12-07
 Paolo Banchero,paolo banchero,ORL,F,Out,True,False,2026-12-14,"Banchero (ankle) is ""progressing well"" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a tim",2026-12-07
+Dean Wade,dean wade,PHI,F,Out,True,False,2026-12-10,"Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",2026-12-07
 Jaylen Brown,jaylen brown,PHI,G,Out,True,False,2026-12-10,"Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",2026-12-07
-Dean Wade,dean wade,PHI,F,Out,True,False,2026-12-10,Wade (hamstring) has been ruled out for Friday's game against Atlanta.,2026-12-07
 Ariel Hukporti,ariel hukporti,PHI,C,Out,True,False,2027-10-01,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-12-07
 Dejounte Murray,dejounte murray,PHX,G,Out,True,False,2026-12-10,"Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports.",2026-12-07
 Mark Williams,mark williams,PHX,C,Out,True,False,2027-02-03,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-12-07
