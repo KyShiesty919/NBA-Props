@@ -129,16 +129,17 @@ PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_ABBREVIATION,POS
 4698719,Trevon Brazile,7,DEN,F
 3978,DeMar DeRozan,7,DEN,G
 4065813,Alpha Diallo,7,DEN,F
-3064290,Aaron Gordon,7,DEN,F
+2991139,Kris Dunn,7,DEN,G
+4066648,Rui Hachimura,7,DEN,F
 4433607,DaRon Holmes II,7,DEN,F
 4565698,Bryce Hopkins,7,DEN,F
 3138196,Cameron Johnson,7,DEN,F
 3112335,Nikola Jokic,7,DEN,C
 4592427,Spencer Jones,7,DEN,F
 3135046,Tyus Jones,7,DEN,G
+3936099,Derrick Jones Jr.,7,DEN,F
 3936299,Jamal Murray,7,DEN,G
 4433629,Ryan Nembhard,7,DEN,G
-4431690,Zeke Nnaji,7,DEN,F
 4432181,Julian Strawther,7,DEN,G
 5105592,Cam Whitmore,7,DEN,F
 3908845,John Collins,8,DET,F
@@ -214,17 +215,16 @@ PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_ABBREVIATION,POS
 6580,Bradley Beal,12,LAC,G
 4845363,Cam Christie,12,LAC,G
 5106258,Gradey Dick,12,LAC,G
-2991139,Kris Dunn,12,LAC,G
 4396907,Darius Garland,12,LAC,G
-4066648,Rui Hachimura,12,LAC,F
+3064290,Aaron Gordon,12,LAC,F
 3913176,Brandon Ingram,12,LAC,F
 4432170,Isaiah Jackson,12,LAC,F
-3936099,Derrick Jones Jr.,12,LAC,F
 3448,Brook Lopez,12,LAC,C
 5105832,Nick Martinelli,12,LAC,F
 5075626,Baba Miller,12,LAC,F
 4396818,Jordan Miller,12,LAC,G
 5108024,Yanic Konan Niederhauser,12,LAC,C
+4431690,Zeke Nnaji,12,LAC,F
 4398390,Jalen Pickett,12,LAC,G
 4702352,Kobe Sanders,12,LAC,G
 4065778,Max Strus,12,LAC,G
