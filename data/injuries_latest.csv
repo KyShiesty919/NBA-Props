@@ -32,8 +32,6 @@ Jalen Duren,jalen duren,DET,C,Out,True,False,2026-12-27,Duren (hamstring) has be
 Cade Cunningham,cade cunningham,DET,G,Out,True,False,2026-12-27,"Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",2026-12-25
 Taurean Prince,taurean prince,DET,F,Out,True,False,2026-12-27,"Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",2026-12-25
 De'Anthony Melton,deanthony melton,GSW,G,Out,True,False,2026-12-27,Melton (knee) has been ruled out for Friday's game against Denver.,2026-12-25
-Draymond Green,draymond green,GSW,F,Out,True,False,2026-12-25,Green (abdomen) is probable for Friday's game against the Nuggets.,2026-12-25
-Stephen Curry,stephen curry,GSW,G,Day-To-Day,False,True,2026-12-25,Curry (elbow) is questionable for Friday's game against Denver.,2026-12-25
 Moses Moody,moses moody,GSW,G,Out,True,False,2027-01-15,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,2026-12-25
 Jimmy Butler III,jimmy butler,GSW,F,Out,True,False,2027-01-15,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-25
 Kristaps Porzingis,kristaps porzingis,GSW,C,Out,True,False,2027-01-02,Porzingis announced on his social media that he's stepping away from basketball.,2026-12-25
@@ -42,13 +40,12 @@ Braden Smith,braden smith,IND,G,Day-To-Day,False,True,2026-12-26,Smith (illness)
 Tyrese Haliburton,tyrese haliburton,IND,G,Out,True,False,2027-01-09,"Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",2026-12-25
 Quenton Jackson,quenton jackson,IND,G,Out,True,False,2027-03-02,"Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",2026-12-25
 Ben Sheppard,ben sheppard,IND,G,Out,True,False,2027-01-02,"Head coach Rick Carlise confirmed Sheppard will miss ""months"" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com repor",2026-12-25
-Isaiah Jackson,isaiah jackson,LAC,F,Day-To-Day,False,True,2026-12-26,"Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",2026-12-25
-Keaton Wagler,keaton wagler,LAC,G,Day-To-Day,False,True,2026-12-26,"Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",2026-12-25
-Darius Garland,darius garland,LAC,G,Day-To-Day,False,True,2026-12-26,"Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",2026-12-25
+Darius Garland,darius garland,LAC,G,Out,True,False,2026-12-27,Garland (ankle) is listed as out for Saturday's game versus Memphis.,2026-12-25
+Isaiah Jackson,isaiah jackson,LAC,F,Out,True,False,2026-12-27,Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.,2026-12-25
 Bradley Beal,bradley beal,LAC,G,Out,True,False,2026-12-31,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-12-25
 Jordan Miller,jordan miller,LAC,G,Out,True,False,2027-03-02,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-12-25
 Luka Doncic,luka doncic,LAL,G,Out,True,False,2026-12-27,Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.,2026-12-25
-Quinten Post,quinten post,MEM,C,Out,True,False,2026-12-26,Post (ankle) has been ruled out for Wednesday's game against the Raptors.,2026-12-25
+Quinten Post,quinten post,MEM,C,Out,True,False,2026-12-27,Post (ankle) is listed as out for Saturday's game versus the Clippers.,2026-12-25
 Karim Lopez,karim lopez,MEM,F,Out,True,False,2026-12-29,Lopez (hamstring) has been ruled out for Monday's game at New Orleans.,2026-12-25
 Lawson Lovering,lawson lovering,MEM,C,Day-To-Day,False,True,2026-12-27,Lovering will come off the bench in Tuesday's tilt with the 76ers.,2026-12-25
 Ty Jerome,ty jerome,MEM,G,Out,True,False,2027-01-03,"Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",2026-12-25
@@ -59,6 +56,7 @@ Tyler Herro,tyler herro,MIL,G,Out,True,False,2026-12-27,Herro (lumbar spine spas
 Caris LeVert,caris levert,MIL,G,Out,True,False,2026-12-27,LeVert (knee) has been ruled out for Wednesday's game against Minnesota.,2026-12-25
 Jaime Jaquez Jr.,jaime jaquez,MIL,F,Out,True,False,2026-12-27,Jaquez (ankle) is out for Wednesday's game against Minnesota.,2026-12-25
 Myles Turner,myles turner,MIL,C,Out,True,False,2027-01-12,The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma,2026-12-25
+Jaylen Clark,jaylen clark,MIN,G,Out,True,False,2026-12-27,"Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal ove",2026-12-25
 Jonathan Kuminga,jonathan kuminga,MIN,F,Out,True,False,2026-12-27,Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.,2026-12-25
 Terrence Shannon Jr.,terrence shannon,MIN,G,Out,True,False,2026-12-27,Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.,2026-12-25
 Bones Hyland,bones hyland,MIN,G,Out,True,False,2026-12-27,Hyland (right ankle sprain) is out for Friday's game against the Thunder.,2026-12-25
@@ -103,6 +101,8 @@ Jakob Poeltl,jakob poeltl,TOR,C,Out,True,False,2026-12-26,Poeltl (oblique) is qu
 Trayce Jackson-Davis,trayce jackson davis,TOR,F,Out,True,False,2026-12-28,"Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",2026-12-25
 Scottie Barnes,scottie barnes,TOR,F,Out,True,False,2026-12-28,"Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per",2026-12-25
 Kawhi Leonard,kawhi leonard,TOR,F,Out,True,False,2027-02-26,"Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",2026-12-25
+Lauri Markkanen,lauri markkanen,UTA,F,Day-To-Day,False,True,2026-12-26,Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.,2026-12-25
+Jusuf Nurkic,jusuf nurkic,UTA,C,Day-To-Day,False,True,2026-12-26,Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.,2026-12-25
 Josh Green,josh green,UTA,G,Out,True,False,2026-12-30,"Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",2026-12-25
 Darryn Peterson,darryn peterson,UTA,G,Out,True,False,2026-12-30,"Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",2026-12-25
 Anthony Davis,anthony davis,WAS,F,Day-To-Day,False,True,2026-12-26,Davis (back) is listed as questionable for Saturday's game against the Trail Blazers.,2026-12-25
