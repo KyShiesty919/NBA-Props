@@ -20,18 +20,18 @@ P.J. Washington,pj washington,DAL,F,Out,True,False,2027-01-04,Washington (finger
 Kyrie Irving,kyrie irving,DAL,G,Out,True,False,2027-01-01,Irving (left knee injury management) is out for Tuesday's game against the Heat.,2026-12-28
 Dereck Lively II,dereck lively,DAL,C,Out,True,False,2027-01-01,Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.,2026-12-28
 Jett Howard,jett howard,DAL,G,Out,True,False,2027-01-01,Howard (knee) has been ruled out for Wednesday's game against the Kings.,2026-12-28
+Rui Hachimura,rui hachimura,DEN,F,Out,True,False,2026-12-31,Hachimura (illness) is out for Monday's matchup with Minnesota.,2026-12-28
 Trevon Brazile,trevon brazile,DEN,F,Out,True,False,2027-01-05,Brazile (thumb) has been ruled out for Monday's game against Minnesota.,2026-12-28
 Spencer Jones,spencer jones,DEN,F,Out,True,False,2027-01-05,Jones (thumb) has been ruled out for Monday's game against the Timberwolves.,2026-12-28
-Rui Hachimura,rui hachimura,DEN,F,Day-To-Day,False,True,2026-12-28,"Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette.",2026-12-28
 Tolu Smith,tolu smith,DET,F,Day-To-Day,False,True,2026-12-30,Smith (knee) has been ruled out for Sunday's game against Portland.,2026-12-28
 John Collins,john collins,DET,F,Day-To-Day,False,True,2026-12-30,Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.,2026-12-28
 Taurean Prince,taurean prince,DET,F,Out,True,False,2027-01-05,Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.,2026-12-28
 Jalen Duren,jalen duren,DET,C,Out,True,False,2026-12-30,Duren (hamstring) has been ruled out for Sunday's game against Portland.,2026-12-28
 Cade Cunningham,cade cunningham,DET,G,Out,True,False,2027-01-10,"Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",2026-12-28
+Stephen Curry,stephen curry,GSW,G,Out,True,False,2026-12-30,The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.,2026-12-28
 Draymond Green,draymond green,GSW,F,Out,True,False,2026-12-30,"Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",2026-12-28
 De'Anthony Melton,deanthony melton,GSW,G,Out,True,False,2026-12-30,"Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",2026-12-28
 Al Horford,al horford,GSW,C,Out,True,False,2026-12-30,"Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",2026-12-28
-Stephen Curry,stephen curry,GSW,G,Out,True,False,2026-12-30,"Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com repor",2026-12-28
 Moses Moody,moses moody,GSW,G,Out,True,False,2027-01-15,Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.,2026-12-28
 Jimmy Butler III,jimmy butler,GSW,F,Out,True,False,2027-01-15,Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few,2026-12-28
 Kristaps Porzingis,kristaps porzingis,GSW,C,Out,True,False,2027-01-06,Porzingis announced on his social media that he's stepping away from basketball.,2026-12-28
@@ -45,8 +45,8 @@ Baba Miller,baba miller,LAC,F,Day-To-Day,False,True,2026-12-29,"Miller (foot) is
 Darius Garland,darius garland,LAC,G,Day-To-Day,False,True,2026-12-29,"Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",2026-12-28
 Bradley Beal,bradley beal,LAC,G,Out,True,False,2026-12-31,"Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",2026-12-28
 Jordan Miller,jordan miller,LAC,G,Out,True,False,2027-03-02,"Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",2026-12-28
-Cameron Carr,cameron carr,LAL,G,Day-To-Day,False,True,2026-12-29,"Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",2026-12-28
-Luka Doncic,luka doncic,LAL,G,Day-To-Day,False,True,2026-12-29,"Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",2026-12-28
+Luka Doncic,luka doncic,LAL,G,Day-To-Day,False,True,2026-12-29,Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets.,2026-12-28
+Cameron Carr,cameron carr,LAL,G,Out,True,False,2026-12-31,Carr (hip) is out for Tuesday's game against the Rockets.,2026-12-28
 Quinten Post,quinten post,MEM,C,Out,True,False,2027-01-03,Post (ankle) has been ruled out for Tuesday's game against the Spurs.,2026-12-28
 Kris Murray,kris murray,MEM,F,Day-To-Day,False,True,2026-12-29,Murray (back) is questionable for Tuesday's game versus the Spurs.,2026-12-28
 Karim Lopez,karim lopez,MEM,F,Out,True,False,2027-01-02,Lopez (hamstring) has been ruled out for Monday's game at New Orleans.,2026-12-28
@@ -79,17 +79,17 @@ Franz Wagner,franz wagner,ORL,F,Out,True,False,2026-12-31,"Wagner (ankle) is pro
 Goga Bitadze,goga bitadze,ORL,C,Out,True,False,2027-10-01,"Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports.",2026-12-28
 Noah Penda,noah penda,ORL,F,Out,True,False,2027-01-12,Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.,2026-12-28
 Izaiyah Nelson,izaiyah nelson,ORL,F,Out,True,False,2027-01-01,"Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports.",2026-12-28
-LeBron James,lebron james,PHI,F,Day-To-Day,False,True,2026-12-29,James (back) has been ruled out for Sunday's game against the Clippers.,2026-12-28
+Joel Embiid,joel embiid,PHI,C,Day-To-Day,False,True,2026-12-29,Embiid (ankle) is listed as questionable for Tuesday's game against the Kings.,2026-12-28
+LeBron James,lebron james,PHI,F,Day-To-Day,False,True,2026-12-29,James (back) is listed as questionable for Tuesday's game against the Kings.,2026-12-28
 Ariel Hukporti,ariel hukporti,PHI,C,Out,True,False,2027-10-01,"Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",2026-12-28
 Dillon Brooks,dillon brooks,PHX,F,Out,True,False,2026-12-30,"Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",2026-12-28
 Koa Peat,koa peat,PHX,F,Out,True,False,2026-12-30,"Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",2026-12-28
 Mark Williams,mark williams,PHX,C,Out,True,False,2027-02-03,"Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",2026-12-28
-Robert Williams III,robert williams,POR,C,Day-To-Day,False,True,2026-12-29,Williams (rest) has been ruled out for Sunday's game against Detroit.,2026-12-28
-Donovan Clingan,donovan clingan,POR,C,Day-To-Day,False,True,2026-12-29,Clingan will not return to Sunday's game against the Pistons due to a right ankle injury.,2026-12-28
-Damian Lillard,damian lillard,POR,G,Out,True,False,2027-01-02,Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaitin,2026-12-28
+Donovan Clingan,donovan clingan,POR,C,Day-To-Day,False,True,2026-12-29,Clingan (ankle) is listed as questionable for Tuesday's game against the Nets.,2026-12-28
+Damian Lillard,damian lillard,POR,G,Out,True,False,2026-12-29,Lillard (calf) is questionable to play in Tuesday's game against the Nets.,2026-12-28
 Vit Krejci,vit krejci,POR,G,Out,True,False,2027-01-12,"Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports.",2026-12-28
 Shaedon Sharpe,shaedon sharpe,POR,G,Out,True,False,2027-03-02,"Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN.",2026-12-28
-Leaky Black,leaky black,SAC,F,Day-To-Day,False,True,2026-12-29,Black (ankle) won't play in Sunday's game against the Jazz.,2026-12-28
+Leaky Black,leaky black,SAC,F,Out,True,False,2026-12-31,Black (ankle) won't play in Tuesday's game against the 76ers.,2026-12-28
 Keegan Murray,keegan murray,SAC,F,Out,True,False,2026-12-31,"Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",2026-12-28
 Ben Simmons,ben simmons,SAC,G,Out,True,False,2027-10-01,"Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",2026-12-28
 Jordan McLaughlin,jordan mclaughlin,SAS,G,Day-To-Day,False,True,2026-12-29,McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies.,2026-12-28
