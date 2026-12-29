@@ -162,17 +162,15 @@ PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_ABBREVIATION,POS
 6430,Jimmy Butler III,9,GSW,F
 4433149,LJ Cryer,9,GSW,G
 3975,Stephen Curry,9,GSW,G
-6589,Draymond Green,9,GSW,F
+6583,Anthony Davis,9,GSW,F
 3213,Al Horford,9,GSW,C
 4703396,Graham Ike,9,GSW,F
 5175737,Yaxel Lendeborg,9,GSW,F
 4897449,Malevy Leons,9,GSW,F
 4066436,De'Anthony Melton,9,GSW,G
-4432171,Moses Moody,9,GSW,G
 2990969,Georges Niang,9,GSW,F
 3134903,Gary Payton II,9,GSW,G
 4709138,Brandin Podziemski,9,GSW,G
-3102531,Kristaps Porzingis,9,GSW,C
 4897262,Will Richard,9,GSW,G
 4997536,Gui Santos,9,GSW,F
 4397040,Brandon Williams,9,GSW,G
@@ -514,14 +512,16 @@ PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_ABBREVIATION,POS
 4845374,Bub Carrington,27,WAS,G
 4432907,Justin Champagnie,27,WAS,F
 5104155,Bilal Coulibaly,27,WAS,G
-6583,Anthony Davis,27,WAS,F
 5142718,AJ Dybantsa,27,WAS,F
 5174563,Kyshawn George,27,WAS,F
 2581184,Anthony Gill,27,WAS,F
+6589,Draymond Green,27,WAS,PF
 5238230,Tre Johnson,27,WAS,G
 4432819,Tre Mann,27,WAS,G
 6609,Khris Middleton,27,WAS,F
+4432171,Moses Moody,27,WAS,G
 5105841,Felix Okpara,27,WAS,F
+3102531,Kristaps Porzingis,27,WAS,C
 5144126,Will Riley,27,WAS,G
 5160992,Alex Sarr,27,WAS,C
 5106708,John Ukomadu,27,WAS,F
